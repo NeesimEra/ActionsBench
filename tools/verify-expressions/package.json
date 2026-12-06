@@ -7,6 +7,6 @@
     "verify": "node experiment.mjs"
   },
   "dependencies": {
-    "@actions/expressions": "0.3.61"
+    "@actions/expressions": "0.3.62"
   }
 }
